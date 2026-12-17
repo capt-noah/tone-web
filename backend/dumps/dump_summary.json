@@ -1,0 +1,16 @@
+{
+  "users": 2,
+  "artists": 3,
+  "albums": 5,
+  "music": 4,
+  "music_artists": 4,
+  "playlists": 0,
+  "playlist_songs": 0,
+  "likes": 0,
+  "listening_history": 0,
+  "play_history": 0,
+  "playback_states": 0,
+  "sessions": 9,
+  "sync_queue": 0,
+  "top_tracks": 0
+}

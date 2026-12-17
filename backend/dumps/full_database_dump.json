@@ -1,0 +1,231 @@
+{
+  "users": [
+    {
+      "id": "f8197065-b563-4fa0-87fb-410ae72da736",
+      "telegram_id": null,
+      "username": "mr_tester",
+      "hashed_password": "$2b$10$m0Xy6jOUM92.mE7.0J4i/uZpN6EbRnR57cwOYM02WOmZhFEAeJInG",
+      "first_name": "Mr",
+      "last_name": "Tester",
+      "profile_photo": null,
+      "joined_at": "2026-04-24T10:52:16.022Z",
+      "email": "tester@gmail.com"
+    },
+    {
+      "id": "dbc5a100-d300-445c-a319-776ac22293fc",
+      "telegram_id": "391514227",
+      "username": "capt_noah",
+      "hashed_password": "$2b$10$oupDbDrQ8W71O7gMDGNBS.zxoG/HCnPPqV6dVOJ.ds06TSPsq1pX6",
+      "first_name": "Noah",
+      "last_name": "Tesfaye",
+      "profile_photo": "/media/AgACAgQAAxUAAWrt9go4LGoh8DQfNGej--jTX31IAAIvqDEbcwhWF18_QHdxCyJOAQADAgADYwADPQQ",
+      "joined_at": "2026-04-19T14:42:00.882Z",
+      "email": "noahte2020@gmail.com"
+    }
+  ],
+  "artists": [
+    {
+      "id": "c8ff6b13-43d5-4e3f-b289-8485e861e21e",
+      "name": "Alex Jean",
+      "bio": null,
+      "profile_photo": null,
+      "created_at": "2026-11-06T16:52:53.111Z"
+    },
+    {
+      "id": "3acb108b-0959-4399-89ea-555795cdd7f0",
+      "name": "Sondae",
+      "bio": null,
+      "profile_photo": null,
+      "created_at": "2026-11-06T17:00:03.269Z"
+    },
+    {
+      "id": "dd8bfb96-d4a0-41c9-890d-d692e19d8230",
+      "name": "Rick Astley",
+      "bio": null,
+      "profile_photo": null,
+      "created_at": "2026-11-09T03:57:26.956Z"
+    }
+  ],
+  "albums": [
+    {
+      "id": "e6b09ceb-7b77-411f-996c-de8d7cff4a44",
+      "artist_id": "c8ff6b13-43d5-4e3f-b289-8485e861e21e",
+      "title": "Forever in Faith",
+      "cover_art": null,
+      "release_date": null,
+      "created_at": "2026-11-06T16:52:53.615Z"
+    },
+    {
+      "id": "2e66bc54-b063-4f90-8ea1-91dd97a0ec92",
+      "artist_id": "3acb108b-0959-4399-89ea-555795cdd7f0",
+      "title": "Air I Breathe",
+      "cover_art": null,
+      "release_date": null,
+      "created_at": "2026-11-06T17:00:03.761Z"
+    },
+    {
+      "id": "12e3a3ec-04ee-49be-acdd-7f5a026b615c",
+      "artist_id": "dd8bfb96-d4a0-41c9-890d-d692e19d8230",
+      "title": "The Best of Me",
+      "cover_art": null,
+      "release_date": null,
+      "created_at": "2026-11-09T03:57:27.461Z"
+    },
+    {
+      "id": "5f507a14-61b5-4da8-a497-0d7948fb5a27",
+      "artist_id": "c8ff6b13-43d5-4e3f-b289-8485e861e21e",
+      "title": "THEE AUTHORS BALLAD",
+      "cover_art": null,
+      "release_date": null,
+      "created_at": "2026-11-09T05:56:20.057Z"
+    },
+    {
+      "id": "dad49e7f-6b54-4dd5-b80e-f6d592ba9efe",
+      "artist_id": "c8ff6b13-43d5-4e3f-b289-8485e861e21e",
+      "title": "Stand Firm, You'll Win",
+      "cover_art": null,
+      "release_date": null,
+      "created_at": "2026-11-09T05:56:40.372Z"
+    }
+  ],
+  "music": [
+    {
+      "id": "ed945904-1424-4d2a-adbc-d4a745028232",
+      "uploader_id": "dbc5a100-d300-445c-a319-776ac22293fc",
+      "album_id": "e6b09ceb-7b77-411f-996c-de8d7cff4a44",
+      "audio_file_id": "CQACAgQAAxkDAAMPau4F5IEnRXeliaWCLzT3saVOogEAAo4gAAKBe3FTDgTVEb8xz4s9BA",
+      "cover_file_id": null,
+      "title": "Forever in Faith",
+      "duration_sec": 131,
+      "mime_type": "audio/mpeg",
+      "file_size": 2262116,
+      "uploaded_at": "2026-11-06T16:52:54.108Z",
+      "plays": 0
+    },
+    {
+      "id": "68d26bfe-3b8d-4589-80ff-ca7287265529",
+      "uploader_id": "dbc5a100-d300-445c-a319-776ac22293fc",
+      "album_id": "2e66bc54-b063-4f90-8ea1-91dd97a0ec92",
+      "audio_file_id": "CQACAgQAAxkDAAMQau4Hkta-o4ImxyJdJ9qUkxJEpSoAApMgAAKBe3FTm2NCyaq8BjA9BA",
+      "cover_file_id": null,
+      "title": "Air I Breathe",
+      "duration_sec": 162,
+      "mime_type": "audio/mpeg",
+      "file_size": 2668909,
+      "uploaded_at": "2026-11-06T17:00:04.245Z",
+      "plays": 0
+    },
+    {
+      "id": "a815ae04-5b95-4e63-8040-6001dffb7158",
+      "uploader_id": "dbc5a100-d300-445c-a319-776ac22293fc",
+      "album_id": "5f507a14-61b5-4da8-a497-0d7948fb5a27",
+      "audio_file_id": "CQACAgQAAxkDAAMRavFggqwwx7eNpisWDwdyOALlWoEAAsYeAALYMohTMbhLFhnBIc09BA",
+      "cover_file_id": null,
+      "title": "In My Bag",
+      "duration_sec": 133,
+      "mime_type": "audio/mpeg",
+      "file_size": 2406370,
+      "uploaded_at": "2026-11-09T05:56:20.569Z",
+      "plays": 0
+    },
+    {
+      "id": "55ef9adf-b602-4b44-8cae-768e914d75d9",
+      "uploader_id": "dbc5a100-d300-445c-a319-776ac22293fc",
+      "album_id": "dad49e7f-6b54-4dd5-b80e-f6d592ba9efe",
+      "audio_file_id": "CQACAgQAAxkDAAMSavFglyaQlZdq5lfP81v95mH2oi0AAsceAALYMohT6J7vmkJ7E4k9BA",
+      "cover_file_id": null,
+      "title": "Stand Firm, You'll Win",
+      "duration_sec": 155,
+      "mime_type": "audio/mpeg",
+      "file_size": 2778910,
+      "uploaded_at": "2026-11-09T05:56:40.851Z",
+      "plays": 0
+    }
+  ],
+  "music_artists": [
+    {
+      "music_id": "ed945904-1424-4d2a-adbc-d4a745028232",
+      "artist_id": "c8ff6b13-43d5-4e3f-b289-8485e861e21e",
+      "is_primary": true
+    },
+    {
+      "music_id": "68d26bfe-3b8d-4589-80ff-ca7287265529",
+      "artist_id": "3acb108b-0959-4399-89ea-555795cdd7f0",
+      "is_primary": true
+    },
+    {
+      "music_id": "a815ae04-5b95-4e63-8040-6001dffb7158",
+      "artist_id": "c8ff6b13-43d5-4e3f-b289-8485e861e21e",
+      "is_primary": true
+    },
+    {
+      "music_id": "55ef9adf-b602-4b44-8cae-768e914d75d9",
+      "artist_id": "c8ff6b13-43d5-4e3f-b289-8485e861e21e",
+      "is_primary": true
+    }
+  ],
+  "playlists": [],
+  "playlist_songs": [],
+  "likes": [],
+  "listening_history": [],
+  "play_history": [],
+  "playback_states": [],
+  "sessions": [
+    {
+      "id": "04f27299-6518-46d5-8fe6-17ffef8d1392",
+      "user_id": "dbc5a100-d300-445c-a319-776ac22293fc",
+      "expires_at": "2026-11-15T19:24:14.699Z",
+      "created_at": "2026-10-16T19:24:14.759Z"
+    },
+    {
+      "id": "f1963b7a-2633-4af0-ac86-2595b6f9fde0",
+      "user_id": "dbc5a100-d300-445c-a319-776ac22293fc",
+      "expires_at": "2026-12-04T19:51:09.602Z",
+      "created_at": "2026-11-04T19:51:09.663Z"
+    },
+    {
+      "id": "6a858cbc-8ae3-422b-9fe0-c30cb39c6ee6",
+      "user_id": "dbc5a100-d300-445c-a319-776ac22293fc",
+      "expires_at": "2026-12-05T05:36:53.459Z",
+      "created_at": "2026-11-05T05:36:53.518Z"
+    },
+    {
+      "id": "00027c87-73d3-4016-a4a8-efbca4dbff3f",
+      "user_id": "dbc5a100-d300-445c-a319-776ac22293fc",
+      "expires_at": "2026-12-05T15:08:57.865Z",
+      "created_at": "2026-11-05T15:08:57.927Z"
+    },
+    {
+      "id": "5270653c-dd65-43c8-9407-3169be957892",
+      "user_id": "dbc5a100-d300-445c-a319-776ac22293fc",
+      "expires_at": "2026-12-05T15:17:31.870Z",
+      "created_at": "2026-11-05T15:17:31.936Z"
+    },
+    {
+      "id": "a9b0db28-2e0e-4d88-ba6d-88d2b7269254",
+      "user_id": "dbc5a100-d300-445c-a319-776ac22293fc",
+      "expires_at": "2026-12-06T13:40:48.219Z",
+      "created_at": "2026-11-06T13:40:48.283Z"
+    },
+    {
+      "id": "87c9270c-444f-4381-a748-a11d2f084ce9",
+      "user_id": "dbc5a100-d300-445c-a319-776ac22293fc",
+      "expires_at": "2026-12-06T14:59:26.155Z",
+      "created_at": "2026-11-06T14:59:26.301Z"
+    },
+    {
+      "id": "0972b91d-77db-4e9c-b58b-396afee56996",
+      "user_id": "dbc5a100-d300-445c-a319-776ac22293fc",
+      "expires_at": "2026-12-06T15:39:50.320Z",
+      "created_at": "2026-11-06T15:39:50.383Z"
+    },
+    {
+      "id": "ea778271-cee9-47de-b45b-c620b8f81514",
+      "user_id": "dbc5a100-d300-445c-a319-776ac22293fc",
+      "expires_at": "2026-12-06T16:24:39.627Z",
+      "created_at": "2026-11-06T16:24:39.776Z"
+    }
+  ],
+  "sync_queue": [],
+  "top_tracks": []
+}

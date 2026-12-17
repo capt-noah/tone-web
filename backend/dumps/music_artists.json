@@ -1,0 +1,22 @@
+[
+  {
+    "music_id": "ed945904-1424-4d2a-adbc-d4a745028232",
+    "artist_id": "c8ff6b13-43d5-4e3f-b289-8485e861e21e",
+    "is_primary": true
+  },
+  {
+    "music_id": "68d26bfe-3b8d-4589-80ff-ca7287265529",
+    "artist_id": "3acb108b-0959-4399-89ea-555795cdd7f0",
+    "is_primary": true
+  },
+  {
+    "music_id": "a815ae04-5b95-4e63-8040-6001dffb7158",
+    "artist_id": "c8ff6b13-43d5-4e3f-b289-8485e861e21e",
+    "is_primary": true
+  },
+  {
+    "music_id": "55ef9adf-b602-4b44-8cae-768e914d75d9",
+    "artist_id": "c8ff6b13-43d5-4e3f-b289-8485e861e21e",
+    "is_primary": true
+  }
+]

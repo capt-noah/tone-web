@@ -1,0 +1,24 @@
+[
+  {
+    "id": "f8197065-b563-4fa0-87fb-410ae72da736",
+    "telegram_id": null,
+    "username": "mr_tester",
+    "hashed_password": "$2b$10$m0Xy6jOUM92.mE7.0J4i/uZpN6EbRnR57cwOYM02WOmZhFEAeJInG",
+    "first_name": "Mr",
+    "last_name": "Tester",
+    "profile_photo": null,
+    "joined_at": "2026-04-24T10:52:16.022Z",
+    "email": "tester@gmail.com"
+  },
+  {
+    "id": "dbc5a100-d300-445c-a319-776ac22293fc",
+    "telegram_id": "391514227",
+    "username": "capt_noah",
+    "hashed_password": "$2b$10$oupDbDrQ8W71O7gMDGNBS.zxoG/HCnPPqV6dVOJ.ds06TSPsq1pX6",
+    "first_name": "Noah",
+    "last_name": "Tesfaye",
+    "profile_photo": "/media/AgACAgQAAxUAAWrt9go4LGoh8DQfNGej--jTX31IAAIvqDEbcwhWF18_QHdxCyJOAQADAgADYwADPQQ",
+    "joined_at": "2026-04-19T14:42:00.882Z",
+    "email": "noahte2020@gmail.com"
+  }
+]

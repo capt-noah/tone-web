@@ -1,0 +1,42 @@
+[
+  {
+    "id": "e6b09ceb-7b77-411f-996c-de8d7cff4a44",
+    "artist_id": "c8ff6b13-43d5-4e3f-b289-8485e861e21e",
+    "title": "Forever in Faith",
+    "cover_art": null,
+    "release_date": null,
+    "created_at": "2026-11-06T16:52:53.615Z"
+  },
+  {
+    "id": "2e66bc54-b063-4f90-8ea1-91dd97a0ec92",
+    "artist_id": "3acb108b-0959-4399-89ea-555795cdd7f0",
+    "title": "Air I Breathe",
+    "cover_art": null,
+    "release_date": null,
+    "created_at": "2026-11-06T17:00:03.761Z"
+  },
+  {
+    "id": "12e3a3ec-04ee-49be-acdd-7f5a026b615c",
+    "artist_id": "dd8bfb96-d4a0-41c9-890d-d692e19d8230",
+    "title": "The Best of Me",
+    "cover_art": null,
+    "release_date": null,
+    "created_at": "2026-11-09T03:57:27.461Z"
+  },
+  {
+    "id": "5f507a14-61b5-4da8-a497-0d7948fb5a27",
+    "artist_id": "c8ff6b13-43d5-4e3f-b289-8485e861e21e",
+    "title": "THEE AUTHORS BALLAD",
+    "cover_art": null,
+    "release_date": null,
+    "created_at": "2026-11-09T05:56:20.057Z"
+  },
+  {
+    "id": "dad49e7f-6b54-4dd5-b80e-f6d592ba9efe",
+    "artist_id": "c8ff6b13-43d5-4e3f-b289-8485e861e21e",
+    "title": "Stand Firm, You'll Win",
+    "cover_art": null,
+    "release_date": null,
+    "created_at": "2026-11-09T05:56:40.372Z"
+  }
+]

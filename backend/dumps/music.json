@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ed945904-1424-4d2a-adbc-d4a745028232",
+    "uploader_id": "dbc5a100-d300-445c-a319-776ac22293fc",
+    "album_id": "e6b09ceb-7b77-411f-996c-de8d7cff4a44",
+    "audio_file_id": "CQACAgQAAxkDAAMPau4F5IEnRXeliaWCLzT3saVOogEAAo4gAAKBe3FTDgTVEb8xz4s9BA",
+    "cover_file_id": null,
+    "title": "Forever in Faith",
+    "duration_sec": 131,
+    "mime_type": "audio/mpeg",
+    "file_size": 2262116,
+    "uploaded_at": "2026-11-06T16:52:54.108Z",
+    "plays": 0
+  },
+  {
+    "id": "68d26bfe-3b8d-4589-80ff-ca7287265529",
+    "uploader_id": "dbc5a100-d300-445c-a319-776ac22293fc",
+    "album_id": "2e66bc54-b063-4f90-8ea1-91dd97a0ec92",
+    "audio_file_id": "CQACAgQAAxkDAAMQau4Hkta-o4ImxyJdJ9qUkxJEpSoAApMgAAKBe3FTm2NCyaq8BjA9BA",
+    "cover_file_id": null,
+    "title": "Air I Breathe",
+    "duration_sec": 162,
+    "mime_type": "audio/mpeg",
+    "file_size": 2668909,
+    "uploaded_at": "2026-11-06T17:00:04.245Z",
+    "plays": 0
+  },
+  {
+    "id": "a815ae04-5b95-4e63-8040-6001dffb7158",
+    "uploader_id": "dbc5a100-d300-445c-a319-776ac22293fc",
+    "album_id": "5f507a14-61b5-4da8-a497-0d7948fb5a27",
+    "audio_file_id": "CQACAgQAAxkDAAMRavFggqwwx7eNpisWDwdyOALlWoEAAsYeAALYMohTMbhLFhnBIc09BA",
+    "cover_file_id": null,
+    "title": "In My Bag",
+    "duration_sec": 133,
+    "mime_type": "audio/mpeg",
+    "file_size": 2406370,
+    "uploaded_at": "2026-11-09T05:56:20.569Z",
+    "plays": 0
+  },
+  {
+    "id": "55ef9adf-b602-4b44-8cae-768e914d75d9",
+    "uploader_id": "dbc5a100-d300-445c-a319-776ac22293fc",
+    "album_id": "dad49e7f-6b54-4dd5-b80e-f6d592ba9efe",
+    "audio_file_id": "CQACAgQAAxkDAAMSavFglyaQlZdq5lfP81v95mH2oi0AAsceAALYMohT6J7vmkJ7E4k9BA",
+    "cover_file_id": null,
+    "title": "Stand Firm, You'll Win",
+    "duration_sec": 155,
+    "mime_type": "audio/mpeg",
+    "file_size": 2778910,
+    "uploaded_at": "2026-11-09T05:56:40.851Z",
+    "plays": 0
+  }
+]

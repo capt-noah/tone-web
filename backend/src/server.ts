@@ -11,7 +11,9 @@ import playerRoutes from './routes/player.routes';
 import interactionsRoutes from './routes/interactions.routes';
 import matchRoutes from './routes/match.routes';
 import deezerRoutes from './routes/deezer.routes';
+import syncRoutes from './routes/sync.routes';
 import dohRoutes from './routes/doh.routes';
+import crypto from 'crypto';
 import { botUsername } from './config';
 import { logger } from './utils/logger';
 
@@ -28,11 +30,13 @@ app.use(cors({
   origin: true,
   credentials: true,
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH', 'OPTIONS'],
-  allowedHeaders: ['Content-Type', 'Authorization', 'X-Requested-With', 'Accept'],
+  allowedHeaders: ['Content-Type', 'Authorization', 'X-Requested-With', 'Accept', 'X-Request-ID'],
 }));
 
-// Compact HTTP Logger Middleware
+// Compact HTTP Logger Middleware with Request ID Tracking
 app.use((req, res, next) => {
+  (req as any).id = req.headers['x-request-id'] || crypto.randomUUID().slice(0, 8);
+  res.setHeader('X-Request-ID', (req as any).id);
   const start = Date.now();
   res.on('finish', () => {
     const duration = Date.now() - start;
@@ -44,6 +48,7 @@ app.use((req, res, next) => {
 // Routes
 app.use('/', dohRoutes);
 app.use('/api', authRoutes);
+app.use('/api/sync', syncRoutes);
 app.use('/api/match', matchRoutes);
 app.use('/api/telegram', telegramRoutes);
 app.use('/api/interactions', interactionsRoutes);
